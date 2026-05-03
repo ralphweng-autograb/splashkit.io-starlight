@@ -2,7 +2,7 @@
     "audio": [
         {
             "funcKey": "play_music_named",
-            "title": "Music Playback\r",
+            "title": "Music Playback",
             "url": "/api/audio/#play-music-named",
             "functions": [
                 "audio_ready",
@@ -14,7 +14,7 @@
         },
         {
             "funcKey": "resume_music",
-            "title": "Pausing and Resuming Game Music\r",
+            "title": "Pausing and Resuming Game Music",
             "url": "/api/audio/#resume-music",
             "functions": [
                 "audio_ready",
@@ -39,7 +39,7 @@
         },
         {
             "funcKey": "stop_music",
-            "title": "Stop/Start Music\r",
+            "title": "Stop/Start Music",
             "url": "/api/audio/#stop-music",
             "functions": [
                 "audio_ready",
@@ -209,7 +209,7 @@
         },
         {
             "funcKey": "closest_point_on_circle",
-            "title": "Closest Point to Mouse on Circle\r",
+            "title": "Closest Point to Mouse on Circle",
             "url": "/api/geometry/#closest-point-on-circle",
             "functions": [
                 "open_window",
@@ -225,25 +225,6 @@
                 "color_blue",
                 "color_red",
                 "refresh_screen",
-                "close_all_windows"
-            ]
-        },
-        {
-            "funcKey": "lines_intersect",
-            "title": "Simple Line Intersect Check",
-            "url": "/api/geometry/#lines-intersect",
-            "functions": [
-                "open_window",
-                "Point2D",
-                "line_from_point_to_point",
-                "draw_line_record",
-                "color_red",
-                "draw_text_no_font_no_size",
-                "color_black",
-                "color_blue",
-                "color_green",
-                "refresh_screen",
-                "delay",
                 "close_all_windows"
             ]
         },
@@ -337,6 +318,25 @@
                 "color_red",
                 "draw_text_no_font_no_size",
                 "color_black",
+                "refresh_screen",
+                "delay",
+                "close_all_windows"
+            ]
+        },
+        {
+            "funcKey": "lines_intersect",
+            "title": "Simple Line Intersect Check",
+            "url": "/api/geometry/#lines-intersect",
+            "functions": [
+                "open_window",
+                "Point2D",
+                "line_from_point_to_point",
+                "draw_line_record",
+                "color_red",
+                "draw_text_no_font_no_size",
+                "color_black",
+                "color_blue",
+                "color_green",
                 "refresh_screen",
                 "delay",
                 "close_all_windows"
@@ -575,7 +575,7 @@
         },
         {
             "funcKey": "random_window_point",
-            "title": "Random Portals\r",
+            "title": "Random Portals",
             "url": "/api/geometry/#random-window-point",
             "functions": [
                 "open_window",
@@ -686,7 +686,7 @@
         },
         {
             "funcKey": "draw_bitmap_named",
-            "title": "SplashKit Logo\r",
+            "title": "SplashKit Logo",
             "url": "/api/graphics/#draw-bitmap-named",
             "functions": [
                 "open_window",
@@ -710,7 +710,7 @@
         },
         {
             "funcKey": "draw_circle",
-            "title": "Circle Showcase\r",
+            "title": "Circle Showcase",
             "url": "/api/graphics/#draw-circle",
             "functions": [
                 "open_window",
@@ -1172,7 +1172,7 @@
         },
         {
             "funcKey": "fill_rectangle_on_bitmap",
-            "title": "Cityscape\r",
+            "title": "Cityscape",
             "url": "/api/graphics/#fill-rectangle-on-bitmap",
             "functions": [
                 "open_window",
@@ -1243,7 +1243,7 @@
         },
         {
             "funcKey": "fill_triangle_on_bitmap",
-            "title": "Hooray! A Red Hat\r",
+            "title": "Hooray! A Red Hat",
             "url": "/api/graphics/#fill-triangle-on-bitmap",
             "functions": [
                 "open_window",
@@ -1303,7 +1303,7 @@
         },
         {
             "funcKey": "free_font",
-            "title": "Freeing Fonts\r",
+            "title": "Freeing Fonts",
             "url": "/api/graphics/#free-font",
             "functions": [
                 "open_window",
@@ -1361,7 +1361,7 @@
         },
         {
             "funcKey": "load_font",
-            "title": "Using Fonts\r",
+            "title": "Using Fonts",
             "url": "/api/graphics/#load-font",
             "functions": [
                 "open_window",
@@ -1411,7 +1411,7 @@
         },
         {
             "funcKey": "text_width_font_named",
-            "title": "Underline Text using Text Width\r",
+            "title": "Underline Text using Text Width",
             "url": "/api/graphics/#text-width-font-named",
             "functions": [
                 "open_window",
@@ -1472,7 +1472,7 @@
     "physics": [
         {
             "funcKey": "sprite_bitmap_collision",
-            "title": "Does SplashKit have bugs?\r",
+            "title": "Does SplashKit have bugs?",
             "url": "/api/physics/#sprite-bitmap-collision",
             "functions": [
                 "open_window",
@@ -1492,7 +1492,7 @@
         },
         {
             "funcKey": "sprite_collision",
-            "title": "Colliding Sprites\r",
+            "title": "Colliding Sprites",
             "url": "/api/physics/#sprite-collision",
             "functions": [
                 "open_window",
@@ -1511,7 +1511,7 @@
         },
         {
             "funcKey": "sprite_point_collision",
-            "title": "Determine Sprite Collisions with Points\r",
+            "title": "Determine Sprite Collisions with Points",
             "url": "/api/physics/#sprite-point-collision",
             "functions": [
                 "open_window",
@@ -1534,7 +1534,7 @@
         },
         {
             "funcKey": "sprite_rectangle_collision",
-            "title": "Detect Sprite Collisions with Rectangles\r",
+            "title": "Detect Sprite Collisions with Rectangles",
             "url": "/api/physics/#sprite-rectangle-collision",
             "functions": [
                 "open_window",
@@ -1559,7 +1559,7 @@
     "raspberry": [
         {
             "funcKey": "raspi_i2c_write_data",
-            "title": "LED Text Scrolling\r",
+            "title": "LED Text Scrolling",
             "url": "/api/raspberry/#raspi-i2c-write-data",
             "functions": [
                 "write_line",
@@ -1576,7 +1576,7 @@
     "sprites": [
         {
             "funcKey": "create_sprite",
-            "title": "Creating a Player Sprite\r",
+            "title": "Creating a Player Sprite",
             "url": "/api/sprites/#create-sprite",
             "functions": [
                 "open_window",
@@ -1594,7 +1594,7 @@
         },
         {
             "funcKey": "draw_sprite",
-            "title": "Drawing a Player Sprite\r",
+            "title": "Drawing a Player Sprite",
             "url": "/api/sprites/#draw-sprite",
             "functions": [
                 "open_window",
@@ -1612,7 +1612,7 @@
         },
         {
             "funcKey": "free_sprite",
-            "title": "Freeing a Sprite\r",
+            "title": "Freeing a Sprite",
             "url": "/api/sprites/#free-sprite",
             "functions": [
                 "open_window",
@@ -1634,7 +1634,7 @@
         },
         {
             "funcKey": "sprite_set_position",
-            "title": "Setting Sprite Position\r",
+            "title": "Setting Sprite Position",
             "url": "/api/sprites/#sprite-set-position",
             "functions": [
                 "open_window",
@@ -1654,7 +1654,7 @@
         },
         {
             "funcKey": "sprite_set_velocity",
-            "title": "Setting Velocity of Sprite\r",
+            "title": "Setting Velocity of Sprite",
             "url": "/api/sprites/#sprite-set-velocity",
             "functions": [
                 "open_window",
@@ -1676,7 +1676,7 @@
         },
         {
             "funcKey": "sprite_set_x",
-            "title": "Setting Sprite X-coordinate\r",
+            "title": "Setting Sprite X-coordinate",
             "url": "/api/sprites/#sprite-set-x",
             "functions": [
                 "open_window",
@@ -1693,7 +1693,7 @@
         },
         {
             "funcKey": "sprite_set_y",
-            "title": "Setting Sprite Y-coordinate\r",
+            "title": "Setting Sprite Y-coordinate",
             "url": "/api/sprites/#sprite-set-y",
             "functions": [
                 "open_window",
@@ -1710,7 +1710,7 @@
         },
         {
             "funcKey": "sprite_x",
-            "title": "Sprite x-coordinate\r",
+            "title": "Sprite x-coordinate",
             "url": "/api/sprites/#sprite-x",
             "functions": [
                 "open_window",
@@ -1730,7 +1730,7 @@
         },
         {
             "funcKey": "sprite_y",
-            "title": "Sprite y-coordinate\r",
+            "title": "Sprite y-coordinate",
             "url": "/api/sprites/#sprite-y",
             "functions": [
                 "open_window",
@@ -1842,7 +1842,7 @@
         },
         {
             "funcKey": "current_ticks",
-            "title": "How many ticks?\r",
+            "title": "How many ticks?",
             "url": "/api/utilities/#current-ticks",
             "functions": [
                 "write_line",
